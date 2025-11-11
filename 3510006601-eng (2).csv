@@ -1,0 +1,36 @@
+﻿"Police-reported hate crime, by type of motivation, selected regions and Canada (selected police services) 1 2 3 4 5"
+"Frequency: Annual"
+"Table: 35-10-0066-01 (formerly CANSIM 252-0092)"
+"Release date: 2025-07-22"
+"Geography: Canada, Province or territory,"
+""
+""
+
+"Geography","Canada, selected police services 6 7 8 9",,,,,,,,,
+"Type of motivation","2015","2016","2017","2018","2019","2020","2021","2022","2023","2024"
+,"Number",,,,,,,,,
+"Total police-reported hate crime 10","1,362","1,409","2,073","1,817","1,951","2,646","3,355","3,612","4,828","4,882"
+"Sexual orientation","141","176","204","186","265","258","438","509","889","658"
+"Mental or Physical Disability","8","11","10","9","3","8","16","15","13","26"
+"Sex and gender","12","24","32","54","56","49","60","90","129","139"
+"Age","4","5","4","9","8","5","14","5","9","10"
+
+
+
+
+Footnotes:
+1,"Hate crimes refer to criminal offences committed against a person or property that is motivated in whole or in part by bias, prejudice or hate based on race, national or ethnic origin, language, colour, religion, sex, age, mental or physical disability, sexual orientation or gender identity or expression, or on any other similar factor. For more information on the concepts, methods and quality of the data contained in this table, consult the statistical data documentation: Uniform Crime Reporting Survey - 3302."
+2,"Data for previous years are available upon request. For further details, contact the Canadian Centre for Justice and Community Safety Statistics at statcan.ccjcss-ccsjsc.statcan@statcan.gc.ca."
+3,"Over the past two decades, police services across Canada have continued to advance their identification and reporting of hate crime incidents. Changes in reporting practices can have an effect on hate crime statistics. For example, an increase in the number of hate crime incidents reported can be influenced by the introduction of a hate crime awareness campaign."
+4,"Hate crime, organized crime and cybercrime data from the Uniform Crime Reporting (UCR) Survey are now revised back one year with each annual release. This approach was introduced for the 2019 data release and was applied to the 2018 revised data."
+5,"Police data on hate crimes reflect only the incidents that come to the attention of police and are classified as hate crimes. Hate crime incident counts include both confirmed and suspected hate crime incidents."
+6,"For all years prior to 2023, includes data covering 99.8% of the Canadian population. Coverage for each province/territory is as follows: Newfoundland and Labrador (100%), Prince Edward Island (99.8%), Nova Scotia (100%), New Brunswick (100%), Quebec (99.3%), Ontario (99.9%), Manitoba (99.3%), Saskatchewan (98.9%), Alberta (100%), British Columbia (100%), Yukon (100%), Northwest Territories (100%) and Nunavut (100%). For 2023 and 2024, included are data covering 99.6% of the Canadian population. Saint John Police Force hate crime data are excluded for these years. Therefore, coverage for each province/territory is as follows: Newfoundland and Labrador (100%), Prince Edward Island (99.8%), Nova Scotia (100%), New Brunswick (90.9%), Quebec (99.3%), Ontario (99.9%), Manitoba (99.3%), Saskatchewan (98.9%), Alberta (100%), British Columbia (100%), Yukon (99.9%), Northwest Territories (100%) and Nunavut (100%). These percentages are based on 2024 populations."
+7,"Excluded from this table are the small number of police services that do not report to the Uniform Crime Reporting Survey (UCR) 2. With the exception of Lasalle Police Service, Kahnawake Mohawk Peacekeepers, Six Nations Police Service and Dalmeny Police Service  in 2017, who provided data through special submission."
+8,"Under the authority of the Canadian Forces Provost Marshal (CFPM), the Canadian Forces Military Police Group (CF MP Gp) is now reporting incidents to the Uniform Crime Reporting (UCR) Survey. They have provided incidents going back to January 2020. Data from the CFPM are aggregated at the national level. Therefore, regional totals will not equal Canada-level totals."
+9,"Selected data at the regional level have been suppressed due to small counts and to protect confidentiality."
+10,"Starting in 2023, data for new expanded coding options for the hate crime type and motivation variables, introduced in version 2.4 of the Uniform Crime Reporting (UCR) Survey, are available from some police service respondents. Police services not yet reporting the new options will begin using them as soon as their Records Management System (RMS) allows it."
+
+
+
+"How to cite: Statistics Canada. Table 35-10-0066-01  Police-reported hate crime, by type of motivation, selected regions and Canada (selected police services)"
+https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510006601
